@@ -6,7 +6,7 @@
 
 ## Стек
 
-React 18, Create React App, React Router 7, Bootstrap 5, react-toastify.
+React 18, Create React App, React Router 7, Bootstrap 5.
 
 ## Запуск
 
